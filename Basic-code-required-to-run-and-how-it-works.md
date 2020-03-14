@@ -47,4 +47,4 @@ Why does it have to be like the example?
 
 10. **get_first_cluster(5)** -> Gets the first cluster (location) of the file. The number between the parentheses is the position in the structure, so depending on where the file is located the position will vary.
 
-11. **open_file(next_cluster, SSI3)** -> Opens a section of the file, which address is specified in next_cluster. As the file cannot be fully opened at once, you need a while or a do-while to read the file by sectors. **Important note:** Any file which is not of txt type requires a processing that is not available or done in this code.
+11. **open_file(next_cluster, SSI3)** -> Opens a section of the file, which address is specified in next_cluster. As the file cannot be fully opened at once, you need a while or a do-while to read the file by sectors. **Important note: Any file which is not of txt type requires a processing that is not available or done in this code.**
