@@ -43,7 +43,7 @@ Why does it have to be like the example?
 
 8. **get_root_dir_first_cluster()** -> Gets the root cluster, or where to start to look for the files and directories available on the SD card
 
-9. **list_dirs_and_files()** -> Reads the SD card and add the found files and directories in a structure. It has to be done in order to be able to open any of the files found later. As it is not possible to read all sectors at once, a while or a do-while clause is needed to read all sectors.
+9. **list_dirs_and_files()** -> Reads the SD card and add the found files and directories in a structure called file_dir. This function has to be called in order to be able to open any of the files found later. As it is not possible to read all sectors at once, a while or a do-while clause is needed for this purpose.
 
 10. **get_first_cluster(5)** -> Gets the first cluster (location) of the file. The number between the parentheses is the position in the structure, so depending on where the file is located the position will vary.
 
