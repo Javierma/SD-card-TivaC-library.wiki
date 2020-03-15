@@ -6,6 +6,7 @@ In order to be able to fully use the code available, it is required to make use 
  3. A new window will be opened. Click on Browse... and navigate to the TivaWare directory
 ![](https://imgur.com/9qRFjzl)
  4. Select the TivaWare directory and click "Open". Next, click Ok
+![](https://imgur.com/XIXFzc8)
  5. In ARM Linker -> Filter Search Path, Include library file or command file as input, click on the icon with a + and browse to the driverlib.lib file. It should be located in path_to_TivaWare/driverlib/ccs/Debug/driverlib.lib
 ![](https://imgur.com/QlRQEXl)
 6. Once added, click on "Apply and close"
