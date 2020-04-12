@@ -42,7 +42,7 @@ Why does it have to be like the example?
 
 1. **startSSI3()** -> First, we need to configure the pins for SSI. For the TM4C board you can use any SSI 0 to 3 so if, for example, you wish to use SSI0, use startSSI0() instead.
 
-2. **while block** -> If the SD card adapter has a Card Detector (CD) pin, it is recommended to make use of it in order to wait until a card is inserted, so the next blocks are not run until required and stability increases.
+2. **while block** -> If the SD card adapter has a Card Detector (CD) pin, it is recommended to make use of it in order to wait until a card is inserted, so the next blocks are not run until required and stability increases. Note: Using a pin of the SSI used port saves code, so it is recommended to have a look to the startSSI code to see which one is used.
 
 3. **initialize_sd(SSI3)** -> The SD card requires an initialization in order to read from it using the SPI protocol
 
