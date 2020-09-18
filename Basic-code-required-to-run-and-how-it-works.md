@@ -18,7 +18,7 @@ There are a few steps required to be able to run the code. Although the main.c f
 	    }
 
 	    SysTick_Wait50ms(40);
-	    initialize_sd(SSI3);
+	    initialise_sd(SSI3);
 	    cs_high(SSI3);
 	    change_speed(SSI3);
 	    cs_low(SSI3);
