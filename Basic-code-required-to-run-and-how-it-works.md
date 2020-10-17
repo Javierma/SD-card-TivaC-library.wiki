@@ -27,7 +27,7 @@ There are a few steps required to be able to run the code. Although the main.c f
 	    long next_cluster=get_root_dir_first_cluster();
 	    do
 	    {
-		next_cluster=list_dirs_and_files(next_cluster,LONG_NAME,GET_SUBDIRS,SSI3);
+		next_cluster=get_files_and_dirs(next_cluster,LONG_NAME,GET_SUBDIRS,SSI3);
 	    }while(next_cluster!=0x0FFFFFFF && next_cluster!=0xFFFFFFFF);
 	    printf("\nDirs and files listed\n\n");
 	    next_cluster=get_first_cluster(5);
@@ -44,7 +44,7 @@ Why does it have to be like the example?
 
 2. **while block** -> If the SD card adapter has a Card Detector (CD) pin, it is recommended to make use of it in order to wait until a card is inserted, so the next blocks are not run until required and stability increases. Note: Using a pin of the SSI used port saves code, so it is recommended to have a look to the startSSI code to see which one is used.
 
-3. **initialize_sd(SSI3)** -> The SD card requires an initialization in order to read from it using the SPI protocol
+3. **initialise_sd(SSI3)** -> The SD card requires an initialization in order to read from it using the SPI protocol
 
 4. **cs_high(SSI3)** -> Set the Chip Select (CS) pin to 1
 
@@ -58,7 +58,7 @@ Why does it have to be like the example?
 
 9. **get_root_dir_first_cluster()** -> Gets the root cluster, or where to start to look for the files and directories available on the SD card
 
-10. **list_dirs_and_files()** -> Reads the SD card and add the found files and directories in a structure called file_dir. This function has to be called in order to be able to open any of the files found later. As it is not possible to read all sectors at once, a while or a do-while clause is needed for this purpose.
+10. **get_files_and_dirs()** -> Reads the SD card and add the found files and directories in a structure called file_dir. This function has to be called in order to be able to open any of the files found later. As it is not possible to read all sectors at once, a while or a do-while clause is needed for this purpose.
 
 11. **get_first_cluster(5)** -> Gets the first cluster (location) of the file. The number between the parentheses is the position in the structure, so depending on where the file is located the position will vary.
 
