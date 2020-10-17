@@ -7,5 +7,5 @@ In case of doubts, consult the following:
 * [Import a project in CCS](https://github.com/Javierma/SD-card-TivaC-library/wiki/Import-a-project-in-Code-Composer-Studio)
 * [Configure your project in order to make use of TivaWare, required to be able to use the code](https://github.com/Javierma/SD-card-TivaC-library/wiki/Use-the-TivaWare-library-in-your-project)
 * [Basic steps to be able to run the code](https://github.com/Javierma/SD-card-TivaC-library/wiki/Basic-code-required-to-run-and-how-it-works)
-* [FAQ](https://github.com/Javierma/SD-card-TivaC-library/wiki/FAQs)
+* [FAQ](https://github.com/Javierma/SD-card-TivaC-library/wiki/FAQ)
 
