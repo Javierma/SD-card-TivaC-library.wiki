@@ -9,10 +9,10 @@ In order to be able to fully use the code available, it is required to make use 
 ![](https://i.imgur.com/zbuPrDj.png)
 
  4. Select the TivaWare directory and click "Open". Next, click Ok
-![](https://i.imgur.com/XIXFzc8.png)
+![](https://i.imgur.com/yz0vsXk.png)
 
  5. In ARM Linker -> Basic options,set the value in bytes for the stack size. Bear in mind that for this project a value of around 12000 bytes is recommended, supposing you not add another global variables that may required increasing its size.
-![](https://imgur.com/pU28MEO)
+![](https://i.imgur.com/Fdc4tYU.png)
 
  6. In ARM Linker -> Filter Search Path, Include library file or command file as input, click on the icon with a + and browse to the driverlib.lib file. It should be located in path_to_TivaWare/driverlib/ccs/Debug/driverlib.lib
 ![](https://i.imgur.com/oRlVVMc.png)
