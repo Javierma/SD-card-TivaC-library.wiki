@@ -16,3 +16,6 @@ This SD card library comes with some code to initialise the SSI to be used to re
 
 5. **I am using the Nokia5110 library and I have a compilation error. What can be the cause of the problem?** <br>
 If you are using both libraries, make sure to rename the startSSI functions and SSI constants to, for example, sd_startSSI and SD_SSI as the Nokia Library have the same constants and functions. Once the change is done, you should be able to compile the code unless there is any other mistake(s).
+
+6. **I have added some code and suddenly I cannot read the SD card or a file in it. What may be wrong?** <br>
+This problem happens due to the stack size. If no stack size is set, at some point a global variable may be reset, becoming unable to continue reading the card or a file. To solve this problem, go to the project properties (right click on the project name -> Properties) -> ARM Linker -> Basic Options -> Set C system stack size and write the corresponding value in bytes, applying and closing when done. To know which value to set, bear in mind that the structure and global variables for this code occupy around 12000 bytes.
